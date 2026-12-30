@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geolibertarian-indonesia-school-thought.github.io/sitemap.xml
