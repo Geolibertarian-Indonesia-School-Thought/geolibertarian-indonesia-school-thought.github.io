@@ -1,3 +1,3 @@
 # GIST
 
-Situs Geolibertarian Indonesia School of Thought.
+Situs Geoliberty Indonesia School of Thought.
