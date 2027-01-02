@@ -28,5 +28,5 @@ if (st) {
     st.textContent = 'Pendaftaran dibuka sampai 7 Februari';
     sk.textContent = f ? 'Isi formulirnya, sekitar 15 menit.' : 'Kirim DM bertuliskan OPREC dan posisi yang kamu incar.';
     if (f) df.textContent = 'Isi formulir';
-  } else { st.textContent = 'Pendaftaran dibuka 18 Januari 2027'; df.href = 'https://ig.me/m/geolibertarianschool.id'; }
+  } else { st.textContent = 'Pendaftaran dibuka 18 Januari 2027'; df.href = 'https://ig.me/m/geolibertyschool.id'; }
 }
